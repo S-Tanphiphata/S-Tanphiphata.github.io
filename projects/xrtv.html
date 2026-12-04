@@ -22,7 +22,7 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&amp;display=swap">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/project.css">
     <link rel="stylesheet" href="../css/case-study.css">
@@ -73,9 +73,8 @@
                     <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
                     All work
                 </a>
-                <p class="cs-kicker">Case study · HCI &amp; UX</p>
                 <h1 class="cs-title">XRTV – Extended Reality Television</h1>
-                <p class="cs-lede">Reimagining television history through Mixed Reality</p>
+                <p class="cs-lede">Reimagining television history through mixed reality</p>
 
                 <!-- Overview -->
                 <dl class="cs-meta">
@@ -100,7 +99,7 @@
                         <dd>Unity, Meta XR SDK, Figma, ESP32, Arduino</dd>
                     </div>
                     <div>
-                        <dt>Team Members</dt>
+                        <dt>Team</dt>
                         <dd>
                             <ul>
                                 <li>Sakdiphat Tanphiphatari</li>
@@ -127,8 +126,7 @@
                 </figure>
                 <div class="cs-cover__actions">
                     <a href="https://www.youtube.com/watch?v=pf3NBIZumzY" target="_blank" rel="noopener noreferrer" class="cs-button cs-button--primary">
-                        View Unity Prototype
-                        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+                        Watch the prototype video
                     </a>
                 </div>
             </div>
@@ -138,46 +136,34 @@
             <aside class="toc" aria-label="Contents">
                 <p class="toc__title">Contents</p>
                 <ol>
-                    <li><a href="#problem">Problem Statement</a></li>
+                    <li><a href="#problem">Problem statement</a></li>
                     <li><a href="#research">Research</a></li>
                     <li><a href="#solution">Solution</a></li>
                     <li><a href="#sketches">Sketches</a></li>
-                    <li><a href="#architecture">Technical Architecture</a></li>
+                    <li><a href="#architecture">Technical architecture</a></li>
                     <li><a href="#results">Results</a></li>
                     <li><a href="#links">Links</a></li>
                 </ol>
             </aside>
 
             <div class="project-body">
-                <!-- Problem Statement -->
+                <!-- Problem statement -->
                 <section id="problem" class="cs-section">
                     <div class="cs-section__head">
-                        <span class="cs-section__num">01</span>
-                        <h2>Problem Statement</h2>
+                        <h2>Problem statement</h2>
                     </div>
                     <blockquote class="cs-quote">"How might we support people in discovering overlooked forms of visual media while making learning about interface evolution accessible, even for XR beginners?"</blockquote>
-                    <p>Television has evolved dramatically since the 1950s, from mechanical systems to digital smart TVs. However, most people are unaware of the rich history of TV interfaces and interaction design. This project explores how Mixed Reality can make learning about this evolution more engaging and accessible.</p>
+                    <p>Television has evolved dramatically since the 1950s, from mechanical systems to digital smart TVs. However, most people are unaware of the rich history of TV interfaces and interaction design. This project explores how mixed reality can make learning about this evolution more engaging and accessible.</p>
                 </section>
 
                 <!-- Research -->
                 <section id="research" class="cs-section">
                     <div class="cs-section__head">
-                        <span class="cs-section__num">02</span>
                         <h2>Research</h2>
                     </div>
-                    <p>We conducted comprehensive user research to understand how people interact with XR technology and what makes historical learning engaging.</p>
-                    <div class="cs-stats">
-                        <div class="cs-stat">
-                            <span class="cs-stat__value">7</span>
-                            <span class="cs-stat__label">Interviews</span>
-                        </div>
-                        <div class="cs-stat">
-                            <span class="cs-stat__value">24</span>
-                            <span class="cs-stat__label">Surveys</span>
-                        </div>
-                    </div>
+                    <p>We interviewed 7 people and collected 24 survey responses to learn how newcomers approach XR and what makes learning about history engaging.</p>
 
-                    <h3 class="cs-subhead">Key Insights</h3>
+                    <h3 class="cs-subhead">Key insights</h3>
                     <ol class="cs-rows">
                         <li>Users unfamiliar with XR need clear onboarding and intuitive controls</li>
                         <li>Physical controls (knobs) create nostalgic connection and enhance engagement</li>
@@ -189,25 +175,24 @@
                 <!-- Solution -->
                 <section id="solution" class="cs-section">
                     <div class="cs-section__head">
-                        <span class="cs-section__num">03</span>
                         <h2>Solution</h2>
                     </div>
-                    <p>XRTV is a Mixed Reality application that lets users interact with historical television sets using both physical and gesture controls, creating an immersive learning experience.</p>
+                    <p>XRTV is a mixed reality application that lets users interact with historical television sets using both physical and gesture controls, creating an immersive learning experience.</p>
                     <div class="cs-features">
                         <div class="cs-feature">
-                            <h3>Knob Controls</h3>
+                            <h3>Knob controls</h3>
                             <p>Physical ESP32-powered dials for authentic retro TV interaction</p>
                         </div>
                         <div class="cs-feature">
-                            <h3>Gesture Control</h3>
+                            <h3>Gesture control</h3>
                             <p>Natural hand tracking for intuitive XR interaction</p>
                         </div>
                         <div class="cs-feature">
-                            <h3>Learning Mode</h3>
+                            <h3>Learning mode</h3>
                             <p>Interactive timeline of TV evolution and interface design</p>
                         </div>
                         <div class="cs-feature">
-                            <h3>MR Passthrough</h3>
+                            <h3>Mixed reality passthrough</h3>
                             <p>Blend virtual TV with real environment for immersive experience</p>
                         </div>
                     </div>
@@ -216,7 +201,6 @@
                 <!-- Sketches -->
                 <section id="sketches" class="cs-section">
                     <div class="cs-section__head">
-                        <span class="cs-section__num">04</span>
                         <h2>Sketches</h2>
                     </div>
                     <p>Early design explorations and wireframe sketches showing the iterative design process for the XRTV interface and user interactions.</p>
@@ -235,16 +219,15 @@
                     </figure>
                 </section>
 
-                <!-- Technical Architecture -->
+                <!-- Technical architecture -->
                 <section id="architecture" class="cs-section">
                     <div class="cs-section__head">
-                        <span class="cs-section__num">05</span>
-                        <h2>Technical Architecture</h2>
+                        <h2>Technical architecture</h2>
                     </div>
                     <div class="cs-flow">
                         <div class="cs-flow__node">
                             <span class="cs-flow__role">Input</span>
-                            <h3>ESP32 Dials</h3>
+                            <h3>ESP32 dials</h3>
                             <p>Physical I/O</p>
                             <p class="cs-flow__detail">Serial communication via USB</p>
                         </div>
@@ -267,18 +250,17 @@
                             <p class="cs-flow__detail">Display &amp; interaction</p>
                         </div>
                     </div>
-                    <p>The system integrates physical ESP32-powered dials that communicate with Unity via serial connection, while Meta XR SDK handles hand tracking and passthrough rendering for an immersive Mixed Reality experience.</p>
+                    <p>The system integrates physical ESP32-powered dials that communicate with Unity via serial connection, while Meta XR SDK handles hand tracking and passthrough rendering for an immersive mixed reality experience.</p>
                 </section>
 
                 <!-- Results -->
                 <section id="results" class="cs-section">
                     <div class="cs-section__head">
-                        <span class="cs-section__num">06</span>
                         <h2>Results</h2>
                     </div>
                     <div class="cs-outcomes">
                         <div class="cs-outcome">
-                            <h3>What Worked</h3>
+                            <h3>What worked</h3>
                             <ul>
                                 <li>Physical knob controls enhanced user engagement</li>
                                 <li>Passthrough MR created immersive learning environment</li>
@@ -286,7 +268,7 @@
                             </ul>
                         </div>
                         <div class="cs-outcome">
-                            <h3>Future Improvements</h3>
+                            <h3>Future improvements</h3>
                             <ul>
                                 <li>Expand TV model library with more historical models</li>
                                 <li>Make gesture control more reliable with clearer guidance</li>
@@ -301,17 +283,16 @@
                 <!-- Links -->
                 <section id="links" class="cs-section">
                     <div class="cs-section__head">
-                        <span class="cs-section__num">07</span>
                         <h2>Links</h2>
                     </div>
                     <div class="cs-actions">
                         <a href="https://github.com/S-Tanphiphata/INFO90009" target="_blank" rel="noopener noreferrer" class="cs-button">
                             <svg class="icon" viewBox="84 7399 20 20" aria-hidden="true"><path d="M94,7399 C99.523,7399 104,7403.59 104,7409.253 C104,7413.782 101.138,7417.624 97.167,7418.981 C96.66,7419.082 96.48,7418.762 96.48,7418.489 C96.48,7418.151 96.492,7417.047 96.492,7415.675 C96.492,7414.719 96.172,7414.095 95.813,7413.777 C98.04,7413.523 100.38,7412.656 100.38,7408.718 C100.38,7407.598 99.992,7406.684 99.35,7405.966 C99.454,7405.707 99.797,7404.664 99.252,7403.252 C99.252,7403.252 98.414,7402.977 96.505,7404.303 C95.706,7404.076 94.85,7403.962 94,7403.958 C93.15,7403.962 92.295,7404.076 91.497,7404.303 C89.586,7402.977 88.746,7403.252 88.746,7403.252 C88.203,7404.664 88.546,7405.707 88.649,7405.966 C88.01,7406.684 87.619,7407.598 87.619,7408.718 C87.619,7412.646 89.954,7413.526 92.175,7413.785 C91.889,7414.041 91.63,7414.493 91.54,7415.156 C90.97,7415.418 89.522,7415.871 88.63,7414.304 C88.63,7414.304 88.101,7413.319 87.097,7413.247 C87.097,7413.247 86.122,7413.234 87.029,7413.87 C87.029,7413.87 87.684,7414.185 88.139,7415.37 C88.139,7415.37 88.726,7417.2 91.508,7416.58 C91.513,7417.437 91.522,7418.245 91.522,7418.489 C91.522,7418.76 91.338,7419.077 90.839,7418.982 C86.865,7417.627 84,7413.783 84,7409.253 C84,7403.59 88.478,7399 94,7399"/></svg>
-                            GitHub Repository
+                            GitHub repository
                         </a>
                         <a href="https://www.figma.com/proto/hra7fA8tehBCS4SazPpiip/Television-MR?node-id=604-248&amp;starting-point-node-id=604%3A248" target="_blank" rel="noopener noreferrer" class="cs-button">
                             <svg class="icon icon--stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg>
-                            Visual Report
+                            Visual report
                         </a>
                     </div>
                 </section>
@@ -321,7 +302,6 @@
                         <span class="next-project__label">Next case study</span>
                         <span class="next-project__title">StudentSwap</span>
                     </span>
-                    <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
                 </a>
             </div>
         </div>
@@ -330,8 +310,8 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; <span id="year"></span> Sakdiphat Tanphiphatari. All rights reserved.</p>
-            <p class="footer-credit">Designed &amp; Built by Tan</p>
+            <p>&copy; <span id="year"></span> Sakdiphat Tanphiphatari. </p>
+            <p class="footer-credit">Designed and built by Tan</p>
         </div>
     </footer>
 

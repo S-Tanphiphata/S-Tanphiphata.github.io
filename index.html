@@ -23,7 +23,7 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&amp;display=swap">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/png" href="/images/favicon.png">
 </head>
@@ -66,18 +66,12 @@
 
     <!-- Hero Section -->
     <section id="hero" class="hero">
-        <canvas id="particle-canvas" aria-hidden="true"></canvas>
         <div class="container">
-            <div class="hero-content">
-                <p class="hero-eyebrow">Sakdiphat (Tan) Tanphiphatari</p>
-                <h1 class="hero-title">Designing experiences <em>people love.</em></h1>
-                <p class="hero-lede">UX researcher, interaction designer and game developer based in Melbourne.</p>
-                <div class="hero-actions">
-                    <a href="#projects" class="btn btn-primary">View my work</a>
-                    <a href="#contact" class="text-link">Get in touch
-                        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-                    </a>
-                </div>
+            <h1 class="hero-title">I research how people use technology, then build what they need.</h1>
+            <p class="hero-lede">I'm Sakdiphat (Tan) Tanphiphatari, a UX researcher, interaction designer and game developer in Melbourne. So far that has meant <a href="projects/xrtv.html">putting old televisions into mixed reality</a>, <a href="projects/studentswap.html">designing a marketplace students can trust</a>, and making games about <a href="projects/lightsout.html">surviving the dark</a> and <a href="projects/chromatic-wizard.html">stealing color</a>.</p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">See all projects</a>
+                <a href="mailto:sakdiphattan@gmail.com" class="text-link">Email me</a>
             </div>
         </div>
     </section>
@@ -86,13 +80,12 @@
     <section id="projects" class="work">
         <div class="container">
             <header class="section-head">
-                <p class="section-kicker">Selected work</p>
                 <h2 class="section-title">Projects</h2>
             </header>
 
             <!-- HCI & UX Projects -->
             <div class="work-group">
-                <h3 class="work-group__title"><span class="work-group__index">01</span>HCI &amp; UX</h3>
+                <h3 class="work-group__title">UX and interaction design</h3>
                 <ol class="work-list">
                     <li>
                         <a href="projects/xrtv.html" class="work-item">
@@ -101,7 +94,7 @@
                             </div>
                             <div class="work-item__body">
                                 <h4 class="work-item__title">XRTV – Extended Reality Television</h4>
-                                <p class="work-item__desc">Reimagining television history through Mixed Reality experiences. A prototype blending retro TV interaction with XR technology.</p>
+                                <p class="work-item__desc">Reimagining television history through mixed reality experiences. A prototype blending retro TV interaction with XR technology.</p>
                                 <ul class="work-item__tags">
                                     <li>UX Research</li>
                                     <li>Mixed Reality</li>
@@ -111,7 +104,6 @@
                                     <li>ESP32</li>
                                 </ul>
                                 <span class="work-item__cta">Read case study
-                                    <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
                                 </span>
                             </div>
                         </a>
@@ -132,7 +124,6 @@
                                     <li>Mobile First</li>
                                 </ul>
                                 <span class="work-item__cta">Read case study
-                                    <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
                                 </span>
                             </div>
                         </a>
@@ -142,7 +133,7 @@
 
             <!-- Game Development Projects -->
             <div class="work-group">
-                <h3 class="work-group__title"><span class="work-group__index">02</span>Game Development</h3>
+                <h3 class="work-group__title">Game development</h3>
                 <ol class="work-list">
                     <li>
                         <a href="projects/lightsout.html" class="work-item">
@@ -160,7 +151,6 @@
                                     <li>Survival Game</li>
                                 </ul>
                                 <span class="work-item__cta">View project
-                                    <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
                                 </span>
                             </div>
                         </a>
@@ -181,7 +171,6 @@
                                     <li>WebGL</li>
                                 </ul>
                                 <span class="work-item__cta">View project
-                                    <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
                                 </span>
                             </div>
                         </a>
@@ -195,7 +184,6 @@
     <section id="about" class="about">
         <div class="container about-grid">
             <header class="section-head">
-                <p class="section-kicker">About</p>
                 <h2 class="section-title">Hi, I'm Tan.</h2>
             </header>
             <div class="about-body">
@@ -203,20 +191,20 @@
 
                 <dl class="principles">
                     <div class="principles__row">
-                        <dt>Research-driven</dt>
-                        <dd>User interviews and testing inform every decision.</dd>
+                        <dt>Research first</dt>
+                        <dd>Seven interviews and 24 surveys shaped XRTV before anything was built.</dd>
                     </div>
                     <div class="principles__row">
-                        <dt>Hands-on design</dt>
-                        <dd>Prototyping from wireframes to interactive demos.</dd>
+                        <dt>Prototype for real</dt>
+                        <dd>Sketches and Figma flows first, then the actual medium: ESP32 dials, a Quest headset, a playable web build.</dd>
                     </div>
                     <div class="principles__row">
-                        <dt>End-to-end</dt>
-                        <dd>From concept through deployment and iteration.</dd>
+                        <dt>Finish and ship</dt>
+                        <dd>Two games published on itch.io, one built solo for Godot Wild Jam #91.</dd>
                     </div>
                 </dl>
 
-                <h3 class="skills-title">Skills &amp; expertise</h3>
+                <h3 class="skills-title">Skills</h3>
                 <ul class="skills-list">
                     <li>User Research</li>
                     <li>User Interviews</li>
@@ -237,10 +225,9 @@
     <section id="contact" class="contact">
         <div class="container">
             <header class="section-head">
-                <p class="section-kicker">Contact</p>
-                <h2 class="section-title">Let's build something together.</h2>
+                <h2 class="section-title">Get in touch</h2>
             </header>
-            <p class="contact-text">I'm always interested in hearing about new projects and opportunities.</p>
+            <p class="contact-text">Email me about roles, collaborations or any of the projects above. My resume has the full history.</p>
             <a href="mailto:sakdiphattan@gmail.com" class="contact-email">sakdiphattan@gmail.com</a>
             <ul class="contact-links">
                 <li>
@@ -270,8 +257,8 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; <span id="year"></span> Sakdiphat Tanphiphatari. All rights reserved.</p>
-            <p class="footer-credit">Designed &amp; Built by Tan</p>
+            <p>&copy; <span id="year"></span> Sakdiphat Tanphiphatari. </p>
+            <p class="footer-credit">Designed and built by Tan</p>
         </div>
     </footer>
 
